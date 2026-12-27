@@ -3,10 +3,10 @@ FROM node:22-alpine
 WORKDIR /app
 
 COPY package*.json ./
-RUN npm ci
+RUN npm ci --include=dev
 
 COPY client/package*.json ./client/
-RUN npm --prefix client ci
+RUN npm --prefix client ci --include=dev
 
 COPY . .
 RUN npm run build
