@@ -2,6 +2,10 @@
 
 Twiggy Genie is an MCP-native food commerce platform, remote Streamable HTTP MCP server, and streaming AI ordering assistant built for **India AI Open Round 2 (AI Engineer · Build)**.
 
+- **Live App:** `https://twiggy-genie-pv42.onrender.com`
+- **Remote MCP:** `https://twiggy-genie-pv42.onrender.com/mcp`
+- **Developer & Evaluator Guide:** See [VERIFY.md](VERIFY.md) for step-by-step testing, MCP client setup (`Claude`, `Cursor`, `MCP Inspector`), and guardrail checks.
+
 ## Quick Start
 
 ### 1. Prerequisites
