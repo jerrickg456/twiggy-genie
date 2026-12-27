@@ -13,7 +13,8 @@
     "build": "npm --prefix client run build && tsc -p tsconfig.json",
     "start": "node dist/server/index.js",
     "eval": "tsx evals/run_evals.ts",
-    "test": "tsx --test server/tests/*.test.ts"
+    "test": "tsx --test server/tests/*.test.ts",
+    "verify:mcp": "tsx scripts/verify-mcp.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
